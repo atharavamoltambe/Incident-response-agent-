@@ -1,0 +1,26 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_resources/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Production build outputs
+dist/
+build/
+out/
+
+# Sensitive environment credentials
+.env
+.env.local
+
+# OS system files
+.DS_Store
+Thumbs.db
